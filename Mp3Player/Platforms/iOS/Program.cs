@@ -1,7 +1,7 @@
 ﻿using ObjCRuntime;
 using UIKit;
 
-namespace sztosplayer;
+namespace Mp3Player;
 
 public class Program
 {

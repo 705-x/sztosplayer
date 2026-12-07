@@ -1,6 +1,6 @@
 ﻿using Microsoft.Extensions.DependencyInjection;
 
-namespace sztosplayer;
+namespace Mp3Player;
 
 public partial class App : Application
 {

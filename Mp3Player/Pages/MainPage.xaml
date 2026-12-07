@@ -1,4 +1,4 @@
-﻿<ContentPage x:Class="sztosplayer.MainPage">
+﻿<ContentPage x:Class="Mp3Player.MainPage">
 
     <ScrollView>
         <VerticalStackLayout

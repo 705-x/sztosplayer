@@ -13,7 +13,7 @@
 		<!-- For example: <RuntimeIdentifiers>maccatalyst-x64;maccatalyst-arm64</RuntimeIdentifiers> -->
 
 		<OutputType>Exe</OutputType>
-		<RootNamespace>sztosplayer</RootNamespace>
+		<RootNamespace>Mp3Player</RootNamespace>
 		<UseMaui>true</UseMaui>
 		<SingleProject>true</SingleProject>
 		<ImplicitUsings>enable</ImplicitUsings>
@@ -22,10 +22,10 @@
 
 
 		<!-- Display name -->
-		<ApplicationTitle>sztosplayer</ApplicationTitle>
+		<ApplicationTitle>Mp3Player</ApplicationTitle>
 
 		<!-- App Identifier -->
-		<ApplicationId>com.companyname.sztosplayer</ApplicationId>
+		<ApplicationId>com.companyname.mp3player</ApplicationId>
 
 		<!-- Versions -->
 		<ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>

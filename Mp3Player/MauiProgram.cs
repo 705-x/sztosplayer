@@ -1,6 +1,6 @@
 using Microsoft.Extensions.Logging;
 
-namespace sztosplayer;
+namespace Mp3Player;
 
 public static class MauiProgram
 {

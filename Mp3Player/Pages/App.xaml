@@ -1,5 +1,5 @@
-﻿<Application xmlns:local="clr-namespace:sztosplayer"
-             x:Class="sztosplayer.App">
+﻿<Application xmlns:local="clr-namespace:Mp3Player"
+             x:Class="Mp3Player.App">
     <Application.Resources>
         <ResourceDictionary>
             <ResourceDictionary.MergedDictionaries>

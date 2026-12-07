@@ -1,7 +1,7 @@
 ﻿using Android.App;
 using Android.Runtime;
 
-namespace sztosplayer;
+namespace Mp3Player;
 
 [Application]
 public class MainApplication : MauiApplication

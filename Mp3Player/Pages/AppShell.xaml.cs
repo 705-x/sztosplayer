@@ -1,4 +1,4 @@
-namespace sztosplayer;
+namespace Mp3Player;
 
 public partial class AppShell : Shell
 {

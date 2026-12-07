@@ -1,6 +1,6 @@
 using Foundation;
 
-namespace sztosplayer;
+namespace Mp3Player;
 
 [Register("SceneDelegate")]
 public class SceneDelegate : MauiUISceneDelegate
